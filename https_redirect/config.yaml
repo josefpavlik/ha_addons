@@ -1,0 +1,8 @@
+name: "HTTPS Redirect"
+version: "1.0"
+slug: "https_redirect"
+description: "Semplice add-on che usa Python per reindirizzare 443 verso 8123"
+startup: services
+ports:
+  443/tcp: 443
+schema: {}
