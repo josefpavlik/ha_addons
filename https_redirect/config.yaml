@@ -1,6 +1,13 @@
 name: "HTTPS Redirect"
 version: "1.0"
 slug: "https_redirect"
+init: false
+arch:
+  - aarch64
+  - amd64
+  - armhf
+  - armv7
+  - i386
 description: "Semplice add-on che usa Python per reindirizzare 443 verso 8123"
 startup: services
 ports:
